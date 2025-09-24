@@ -1,0 +1,615 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F2341BEE2E77783E0075D8E5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F2341BED2E77783E0075D8E5 /* Assets.xcassets */; };
+		F2341BF12E77783E0075D8E5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F2341BF02E77783E0075D8E5 /* Preview Assets.xcassets */; };
+		F2341BFB2E77783E0075D8E5 /* PadelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2341BFA2E77783E0075D8E5 /* PadelTests.swift */; };
+		F2341C052E77783E0075D8E5 /* PadelUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2341C042E77783E0075D8E5 /* PadelUITests.swift */; };
+		F2341C072E77783E0075D8E5 /* PadelUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2341C062E77783E0075D8E5 /* PadelUITestsLaunchTests.swift */; };
+		F2BD19CE2E8469F50094B438 /* yolo11n.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = F2BD19CD2E8469F50094B438 /* yolo11n.mlpackage */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F2341BF72E77783E0075D8E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2341BDE2E77783D0075D8E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F2341BE52E77783D0075D8E5;
+			remoteInfo = Padel;
+		};
+		F2341C012E77783E0075D8E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2341BDE2E77783D0075D8E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F2341BE52E77783D0075D8E5;
+			remoteInfo = Padel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F2341BE62E77783D0075D8E5 /* Padel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Padel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2341BED2E77783E0075D8E5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F2341BF02E77783E0075D8E5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F2341BF62E77783E0075D8E5 /* PadelTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PadelTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2341BFA2E77783E0075D8E5 /* PadelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PadelTests.swift; sourceTree = "<group>"; };
+		F2341C002E77783E0075D8E5 /* PadelUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PadelUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2341C042E77783E0075D8E5 /* PadelUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PadelUITests.swift; sourceTree = "<group>"; };
+		F2341C062E77783E0075D8E5 /* PadelUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PadelUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F2341C132E7EE0BF0075D8E5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F2BD19CD2E8469F50094B438 /* yolo11n.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = yolo11n.mlpackage; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F2B5C0D42E80ABFE006A3740 /* Camera */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Camera; sourceTree = "<group>"; };
+		F2B5C0D72E80AC32006A3740 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App; sourceTree = "<group>"; };
+		F2B5C0D82E80AC49006A3740 /* Tracking */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Tracking; sourceTree = "<group>"; };
+		F2B5C0D92E80AC5B006A3740 /* UI */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = UI; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F2341BE32E77783D0075D8E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2341BF32E77783E0075D8E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2341BFD2E77783E0075D8E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F2341BDD2E77783D0075D8E5 = {
+			isa = PBXGroup;
+			children = (
+				F2341BE82E77783D0075D8E5 /* Padel */,
+				F2341BF92E77783E0075D8E5 /* PadelTests */,
+				F2341C032E77783E0075D8E5 /* PadelUITests */,
+				F2341BE72E77783D0075D8E5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F2341BE72E77783D0075D8E5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F2341BE62E77783D0075D8E5 /* Padel.app */,
+				F2341BF62E77783E0075D8E5 /* PadelTests.xctest */,
+				F2341C002E77783E0075D8E5 /* PadelUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F2341BE82E77783D0075D8E5 /* Padel */ = {
+			isa = PBXGroup;
+			children = (
+				F2B5C0D92E80AC5B006A3740 /* UI */,
+				F2B5C0D82E80AC49006A3740 /* Tracking */,
+				F2B5C0D72E80AC32006A3740 /* App */,
+				F2B5C0D42E80ABFE006A3740 /* Camera */,
+				F2B5C0CB2E80A754006A3740 /* models */,
+				F2341C132E7EE0BF0075D8E5 /* Info.plist */,
+				F2341BED2E77783E0075D8E5 /* Assets.xcassets */,
+				F2341BEF2E77783E0075D8E5 /* Preview Content */,
+			);
+			path = Padel;
+			sourceTree = "<group>";
+		};
+		F2341BEF2E77783E0075D8E5 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F2341BF02E77783E0075D8E5 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F2341BF92E77783E0075D8E5 /* PadelTests */ = {
+			isa = PBXGroup;
+			children = (
+				F2341BFA2E77783E0075D8E5 /* PadelTests.swift */,
+			);
+			path = PadelTests;
+			sourceTree = "<group>";
+		};
+		F2341C032E77783E0075D8E5 /* PadelUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F2341C042E77783E0075D8E5 /* PadelUITests.swift */,
+				F2341C062E77783E0075D8E5 /* PadelUITestsLaunchTests.swift */,
+			);
+			path = PadelUITests;
+			sourceTree = "<group>";
+		};
+		F2B5C0CB2E80A754006A3740 /* models */ = {
+			isa = PBXGroup;
+			children = (
+				F2BD19CD2E8469F50094B438 /* yolo11n.mlpackage */,
+			);
+			path = models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F2341BE52E77783D0075D8E5 /* Padel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2341C0A2E77783E0075D8E5 /* Build configuration list for PBXNativeTarget "Padel" */;
+			buildPhases = (
+				F2341BE22E77783D0075D8E5 /* Sources */,
+				F2341BE32E77783D0075D8E5 /* Frameworks */,
+				F2341BE42E77783D0075D8E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F2B5C0D42E80ABFE006A3740 /* Camera */,
+				F2B5C0D72E80AC32006A3740 /* App */,
+				F2B5C0D82E80AC49006A3740 /* Tracking */,
+				F2B5C0D92E80AC5B006A3740 /* UI */,
+			);
+			name = Padel;
+			productName = Padel;
+			productReference = F2341BE62E77783D0075D8E5 /* Padel.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F2341BF52E77783E0075D8E5 /* PadelTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2341C0D2E77783E0075D8E5 /* Build configuration list for PBXNativeTarget "PadelTests" */;
+			buildPhases = (
+				F2341BF22E77783E0075D8E5 /* Sources */,
+				F2341BF32E77783E0075D8E5 /* Frameworks */,
+				F2341BF42E77783E0075D8E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F2341BF82E77783E0075D8E5 /* PBXTargetDependency */,
+			);
+			name = PadelTests;
+			productName = PadelTests;
+			productReference = F2341BF62E77783E0075D8E5 /* PadelTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F2341BFF2E77783E0075D8E5 /* PadelUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2341C102E77783E0075D8E5 /* Build configuration list for PBXNativeTarget "PadelUITests" */;
+			buildPhases = (
+				F2341BFC2E77783E0075D8E5 /* Sources */,
+				F2341BFD2E77783E0075D8E5 /* Frameworks */,
+				F2341BFE2E77783E0075D8E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F2341C022E77783E0075D8E5 /* PBXTargetDependency */,
+			);
+			name = PadelUITests;
+			productName = PadelUITests;
+			productReference = F2341C002E77783E0075D8E5 /* PadelUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F2341BDE2E77783D0075D8E5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 2600;
+				ORGANIZATIONNAME = com.padel;
+				TargetAttributes = {
+					F2341BE52E77783D0075D8E5 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					F2341BF52E77783E0075D8E5 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = F2341BE52E77783D0075D8E5;
+					};
+					F2341BFF2E77783E0075D8E5 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = F2341BE52E77783D0075D8E5;
+					};
+				};
+			};
+			buildConfigurationList = F2341BE12E77783D0075D8E5 /* Build configuration list for PBXProject "Padel" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F2341BDD2E77783D0075D8E5;
+			productRefGroup = F2341BE72E77783D0075D8E5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F2341BE52E77783D0075D8E5 /* Padel */,
+				F2341BF52E77783E0075D8E5 /* PadelTests */,
+				F2341BFF2E77783E0075D8E5 /* PadelUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F2341BE42E77783D0075D8E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2341BF12E77783E0075D8E5 /* Preview Assets.xcassets in Resources */,
+				F2341BEE2E77783E0075D8E5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2341BF42E77783E0075D8E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2341BFE2E77783E0075D8E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2341BE22E77783D0075D8E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2BD19CE2E8469F50094B438 /* yolo11n.mlpackage in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2341BF22E77783E0075D8E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2341BFB2E77783E0075D8E5 /* PadelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2341BFC2E77783E0075D8E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2341C052E77783E0075D8E5 /* PadelUITests.swift in Sources */,
+				F2341C072E77783E0075D8E5 /* PadelUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F2341BF82E77783E0075D8E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F2341BE52E77783D0075D8E5 /* Padel */;
+			targetProxy = F2341BF72E77783E0075D8E5 /* PBXContainerItemProxy */;
+		};
+		F2341C022E77783E0075D8E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F2341BE52E77783D0075D8E5 /* Padel */;
+			targetProxy = F2341C012E77783E0075D8E5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F2341C082E77783E0075D8E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6K8PPS999W;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F2341C092E77783E0075D8E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6K8PPS999W;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F2341C0B2E77783E0075D8E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Padel/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Padel/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.walidsabbidine.padel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F2341C0C2E77783E0075D8E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Padel/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Padel/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.walidsabbidine.padel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F2341C0E2E77783E0075D8E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.padel.PadelTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Padel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Padel";
+			};
+			name = Debug;
+		};
+		F2341C0F2E77783E0075D8E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.padel.PadelTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Padel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Padel";
+			};
+			name = Release;
+		};
+		F2341C112E77783E0075D8E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.padel.PadelUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Padel;
+			};
+			name = Debug;
+		};
+		F2341C122E77783E0075D8E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.padel.PadelUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Padel;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F2341BE12E77783D0075D8E5 /* Build configuration list for PBXProject "Padel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2341C082E77783E0075D8E5 /* Debug */,
+				F2341C092E77783E0075D8E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2341C0A2E77783E0075D8E5 /* Build configuration list for PBXNativeTarget "Padel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2341C0B2E77783E0075D8E5 /* Debug */,
+				F2341C0C2E77783E0075D8E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2341C0D2E77783E0075D8E5 /* Build configuration list for PBXNativeTarget "PadelTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2341C0E2E77783E0075D8E5 /* Debug */,
+				F2341C0F2E77783E0075D8E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2341C102E77783E0075D8E5 /* Build configuration list for PBXNativeTarget "PadelUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2341C112E77783E0075D8E5 /* Debug */,
+				F2341C122E77783E0075D8E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F2341BDE2E77783D0075D8E5 /* Project object */;
+}
